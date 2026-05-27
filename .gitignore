@@ -1,0 +1,23 @@
+# Bỏ qua các file cài đặt thư viện
+node_modules/
+backend/venv/
+backend/env/
+
+# Bỏ qua các file rác của Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Bỏ qua cơ sở dữ liệu và file tĩnh khổng lồ
+backend/prescription_ai.db
+backend/data/ddinter_raw/*.csv
+
+# Bỏ qua các file cấu hình môi trường
+.env
+.env.local
+
+# Bỏ qua các file log và hệ điều hành
+*.log
+.DS_Store
+Thumbs.db
